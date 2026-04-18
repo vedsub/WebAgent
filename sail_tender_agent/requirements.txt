@@ -1,0 +1,6 @@
+browser-use>=0.1.0
+playwright
+python-dotenv
+pydantic
+pydantic-settings
+langchain-openai
